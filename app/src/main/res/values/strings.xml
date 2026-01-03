@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LinearLayout App</string>
+    <string name="hello_text">Hello World</string>
+    <string name="button_text">Click Me</string>
+    <string name="changed_text">Hello Navya!</string>
+</resources>
